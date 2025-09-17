@@ -41,3 +41,8 @@ function shortesttoChar(S,C) {
 }
 
 // or
+
+function shortesttoChar(s,c){
+  let m = s.split``.reduce((a,e,i)=>e==c?a.concat(i):a,[]);
+  return m.length?[...s].map((_,i)=>Math.min(...m.map(x=>Math.abs(x-i)))):[];
+}
