@@ -26,3 +26,16 @@ Examples:
 
 
 // Solution
+
+function shortesttoChar(S,C) {
+  let ret = []
+  if (C != '') {
+    for (let i = 0, len = S.length; i < len; i++) {
+      let f = S.substring(i).indexOf(C);
+      let b = S.substring(0,i).lastIndexOf(C);
+      let x = f >= 0 & b >= 0 ? Math.min(f,i-b) : f >= 0 ? f : b >= 0 ? i-b : -1;
+      if (x >= 0) ret.push(x)
+    }
+  }
+  return ret
+}
