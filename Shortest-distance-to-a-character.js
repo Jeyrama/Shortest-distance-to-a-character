@@ -39,3 +39,5 @@ function shortesttoChar(S,C) {
   }
   return ret
 }
+
+// or
